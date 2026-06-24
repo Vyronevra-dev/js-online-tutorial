@@ -69,3 +69,19 @@ function square(side) {
 }
 console.log(square(2));
 console.log(square(25));
+
+// CURIOSITY FROM freeCodeCamp
+const user = {
+	userName: "user123",
+	score: 0,
+	isActive: false,
+	nickName: null
+};
+
+if (user.score) {
+	console.log("User Score is: " + user.score);
+}
+
+if (Object.hasOwn(user, "score")) {
+	console.log("User Score is: " + user.score);
+}
